@@ -258,7 +258,7 @@ trait AdminTrait
 	 * @param string $type
 	 * @return void
 	 */
-	private function flashMessage(string $entityKey, string $messageKey, string $type, int $objectCount = null)
+	private function flashMessage(string $entityKey, string $messageKey, string $type, ?int $objectCount = null)
 	{
 
 		$module = $this->getModuleByEntKey($entityKey);
