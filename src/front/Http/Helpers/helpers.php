@@ -86,7 +86,7 @@ if (!function_exists('_header')) {
 	 * @param string|null $linkClass
 	 * @return string
 	 */
-	function _header(string $type, string|null $content, string|null $class, string $tag = null, int $id = null, string $link = null, string $linkClass = null, string $style = null)
+	function _header(string $type, ?string $content, ?string $class, ?string $tag = null, ?int $id = null, ?string $link = null, ?string $linkClass = null, ?string $style = null)
 	{
 
 		if(empty($content)) {

@@ -65,7 +65,7 @@ class ImageCacheController extends BaseController
 	 * @param string $filename
 	 * @return IlluminateResponse
 	 */
-	public function process($width = null, $height = null, int $fit, string $fitpos, int $quality, string $filename)
+	public function process($width, $height, int $fit, string $fitpos, int $quality, string $filename)
 	{
 
 		$disk = 'imgcache';
@@ -119,7 +119,7 @@ class ImageCacheController extends BaseController
 	 * @param string $cachedPath
 	 * @return void
 	 */
-	private function processImage($disk, $width = null, $height = null, int $fit, string $fitpos, int $quality, string $sourcePath, string $cachedPath)
+	private function processImage($disk, $width, $height, int $fit, string $fitpos, int $quality, string $sourcePath, string $cachedPath)
 	{
 
 		$image = Image::read($sourcePath);
