@@ -2681,7 +2681,7 @@ trait AdminBuilderTrait
 	 * @param string|null $pattern
 	 * @return void
 	 */
-	private function lockFilesInDir(string $dirpath, string $pattern = null): void
+	private function lockFilesInDir(string $dirpath, ?string $pattern = null): void
 	{
 
 		if (config('lara.lock_files')) {
@@ -2720,7 +2720,7 @@ trait AdminBuilderTrait
 	 * @param string|null $pattern
 	 * @return void
 	 */
-	private function unlockFilesInDir(string $dirpath, string $pattern = null): void
+	private function unlockFilesInDir(string $dirpath, ?string $pattern = null): void
 	{
 
 		if (config('lara.lock_files')) {

@@ -294,7 +294,7 @@ class Entity extends Model
 	 * @param string|null $value
 	 * @return string
 	 */
-	public function getGroupValuesAttribute(string $value = null)
+	public function getGroupValuesAttribute(?string $value = null)
 	{
 		$array = json_decode($value, true);
 

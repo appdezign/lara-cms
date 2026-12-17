@@ -75,7 +75,7 @@ trait FrontTrait
 	 * @return array
 	 * @throws BindingResolutionException
 	 */
-	private function getFrontLanguageVersions(string $curlang, object $entity = null, $object = null)
+	private function getFrontLanguageVersions(string $curlang, ?object $entity = null, $object = null)
 	{
 
 		$versions = array();

@@ -56,7 +56,7 @@ class EntityObjectRelation extends Model
 	 * @param string|null $value
 	 * @return void
 	 */
-	public function setGroupValuesAttribute(string $value = null)
+	public function setGroupValuesAttribute(?string $value = null)
 	{
 
 		if (empty($value)) {
@@ -83,7 +83,7 @@ class EntityObjectRelation extends Model
 	 * @param string|null $value
 	 * @return string
 	 */
-	public function getGroupValuesAttribute(string $value = null)
+	public function getGroupValuesAttribute(?string $value = null)
 	{
 
 		$array = json_decode($value, true);

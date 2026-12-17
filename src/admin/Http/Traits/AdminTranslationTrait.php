@@ -762,7 +762,7 @@ trait AdminTranslationTrait
 	 * @param string|null $pattern
 	 * @return void
 	 */
-	private function lockFilesInTranslationDir(string $dirpath, string $pattern = null): void
+	private function lockFilesInTranslationDir(string $dirpath, ?string $pattern = null): void
 	{
 
 		if (config('lara.lock_files')) {
@@ -805,7 +805,7 @@ trait AdminTranslationTrait
 	 * @param string|null $pattern
 	 * @return void
 	 */
-	private function unlockFilesInTranslationDir(string $dirpath, string $pattern = null): void
+	private function unlockFilesInTranslationDir(string $dirpath, ?string $pattern = null): void
 	{
 
 		if (config('lara.lock_files')) {
