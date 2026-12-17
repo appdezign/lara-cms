@@ -197,7 +197,7 @@ class Menuitem extends Model
 	 * @param object|null $node
 	 * @return string
 	 */
-	public static function renderNode(object $node = null)
+	public static function renderNode(?object $node = null)
 	{
 
 		$html = '<ul>';

@@ -87,7 +87,7 @@ trait FrontTagTrait
 	 * @param string $taxonomy
 	 * @return object|null
 	 */
-	private function getTags(string $language, object $entity, string $type = 'tree', string $taxonomy = null, bool $withCount = true)
+	private function getTags(string $language, object $entity, string $type = 'tree', ?string $taxonomy = null, bool $withCount = true)
 	{
 
 		$tags = null;
@@ -217,7 +217,7 @@ trait FrontTagTrait
 	 * @param string|null $slug
 	 * @return int|null
 	 */
-	private function getFrontTaxonomyIdbySlug(string $slug = null)
+	private function getFrontTaxonomyIdbySlug(?string $slug = null)
 	{
 
 		if ($slug) {

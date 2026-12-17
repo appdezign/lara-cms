@@ -523,7 +523,7 @@ class LaraEntity
 	 * @param string|null $title
 	 * @return void
 	 */
-	public function setTitle(string $title = null)
+	public function setTitle(?string $title = null)
 	{
 		$this->title = $title;
 	}
@@ -540,7 +540,7 @@ class LaraEntity
 	 * @param string|null $entity_model_class
 	 * @return void
 	 */
-	public function setEntityModelClass(string $entity_model_class = null)
+	public function setEntityModelClass(?string $entity_model_class = null)
 	{
 		$this->entity_model_class = $entity_model_class;
 	}
@@ -557,7 +557,7 @@ class LaraEntity
 	 * @param string|null $entity_controller
 	 * @return void
 	 */
-	public function setEntityController(string $entity_controller = null)
+	public function setEntityController(?string $entity_controller = null)
 	{
 		$this->entity_controller = $entity_controller;
 	}
@@ -574,7 +574,7 @@ class LaraEntity
 	 * @param string|null $method
 	 * @return void
 	 */
-	public function setMethod(string $method = null)
+	public function setMethod(?string $method = null)
 	{
 		$this->method = $method;
 	}
@@ -591,7 +591,7 @@ class LaraEntity
 	 * @param int|null $object_id
 	 * @return void
 	 */
-	public function setObjectId(int $object_id = null)
+	public function setObjectId(?int $object_id = null)
 	{
 		$this->object_id = $object_id;
 	}
@@ -608,7 +608,7 @@ class LaraEntity
 	 * @param string|null $prefix
 	 * @return void
 	 */
-	public function setPrefix(string $prefix = null)
+	public function setPrefix(?string $prefix = null)
 	{
 		$this->prefix = $prefix;
 	}
@@ -625,7 +625,7 @@ class LaraEntity
 	 * @param string|null $entity_route_key
 	 * @return void
 	 */
-	public function setEntityRouteKey(string $entity_route_key = null)
+	public function setEntityRouteKey(?string $entity_route_key = null)
 	{
 		$this->entity_route_key = $entity_route_key;
 	}
@@ -659,7 +659,7 @@ class LaraEntity
 	 * @param string|null $active_route
 	 * @return void
 	 */
-	public function setActiveRoute(string $active_route = null)
+	public function setActiveRoute(?string $active_route = null)
 	{
 		$this->active_route = $active_route;
 	}
@@ -693,7 +693,7 @@ class LaraEntity
 	 * @param string|null $base_entity_route
 	 * @return void
 	 */
-	public function setBaseEntityRoute(string $base_entity_route = null)
+	public function setBaseEntityRoute(?string $base_entity_route = null)
 	{
 		$this->base_entity_route = $base_entity_route;
 	}
@@ -710,7 +710,7 @@ class LaraEntity
 	 * @param string|null $parent_route
 	 * @return void
 	 */
-	public function setParentRoute(string $parent_route = null)
+	public function setParentRoute(?string $parent_route = null)
 	{
 		$this->parent_route = $parent_route;
 	}
@@ -727,7 +727,7 @@ class LaraEntity
 	 * @param string|null $alias
 	 * @return void
 	 */
-	public function setAlias(string $alias = null)
+	public function setAlias(?string $alias = null)
 	{
 		$this->alias = $alias;
 	}
@@ -1392,7 +1392,7 @@ class LaraEntity
 	 * @param string|null $foreign_key
 	 * @return void
 	 */
-	public function setRelationFilterForeignkey(string $foreign_key = null)
+	public function setRelationFilterForeignkey(?string $foreign_key = null)
 	{
 		$this->relationFilterForeignkey = $foreign_key;
 	}
@@ -1408,7 +1408,7 @@ class LaraEntity
 	 * @param string|null $entity_key
 	 * @return void
 	 */
-	public function setRelationFilterEntitykey(string $entity_key = null)
+	public function setRelationFilterEntitykey(?string $entity_key = null)
 	{
 		$this->relationFilterEntitykey = $entity_key;
 	}
@@ -1424,7 +1424,7 @@ class LaraEntity
 	 * @param string|null $model_class
 	 * @return void
 	 */
-	public function setRelationFilterModelclass(string $model_class = null)
+	public function setRelationFilterModelclass(?string $model_class = null)
 	{
 		$this->relationFilterModelclass = $model_class;
 	}

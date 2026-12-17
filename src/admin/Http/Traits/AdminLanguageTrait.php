@@ -481,7 +481,7 @@ trait AdminLanguageTrait
 	 * @param string|null $taxonomy
 	 * @return object|null
 	 */
-	private function getLangEntityTags(string $language, object $entity, string $taxonomy = null)
+	private function getLangEntityTags(string $language, object $entity, ?string $taxonomy = null)
 	{
 
 		$tags = null;
@@ -530,7 +530,7 @@ trait AdminLanguageTrait
 	 * @param string|null $slug
 	 * @return int|null
 	 */
-	private function getLangTaxonomyIdbySlug(string $slug = null)
+	private function getLangTaxonomyIdbySlug(?string $slug = null)
 	{
 
 		if ($slug) {

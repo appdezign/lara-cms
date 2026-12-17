@@ -417,7 +417,7 @@ class EntityBaseModel extends Model
 	 * @return void
 	 * @throws Exception
 	 */
-	public function setPublishFromAttribute(string $date = null)
+	public function setPublishFromAttribute(?string $date = null)
 	{
 		if (!is_null($date)) {
 			$this->attributes['publish_from'] = Carbon::parse($date);
@@ -431,7 +431,7 @@ class EntityBaseModel extends Model
 	 * @return void
 	 * @throws Exception
 	 */
-	public function setPublishToAttribute(string $date = null)
+	public function setPublishToAttribute(?string $date = null)
 	{
 		if (!is_null($date)) {
 			$this->attributes['publish_to'] = Carbon::parse($date);

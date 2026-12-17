@@ -213,7 +213,7 @@ class LaraTool
 	 * @param string|null $title
 	 * @return void
 	 */
-	public function setTitle(string $title = null)
+	public function setTitle(?string $title = null)
 	{
 		$this->title = $title;
 	}
@@ -230,7 +230,7 @@ class LaraTool
 	 * @param string|null $entity_controller
 	 * @return void
 	 */
-	public function setEntityController(string $entity_controller = null)
+	public function setEntityController(?string $entity_controller = null)
 	{
 		$this->entity_controller = $entity_controller;
 	}
@@ -247,7 +247,7 @@ class LaraTool
 	 * @param string|null $method
 	 * @return void
 	 */
-	public function setMethod(string $method = null)
+	public function setMethod(?string $method = null)
 	{
 		$this->method = $method;
 	}
@@ -264,7 +264,7 @@ class LaraTool
 	 * @param string|null $prefix
 	 * @return void
 	 */
-	public function setPrefix(string $prefix = null)
+	public function setPrefix(?string $prefix = null)
 	{
 		$this->prefix = $prefix;
 	}
@@ -281,7 +281,7 @@ class LaraTool
 	 * @param string|null $entity_route_key
 	 * @return void
 	 */
-	public function setEntityRouteKey(string $entity_route_key = null)
+	public function setEntityRouteKey(?string $entity_route_key = null)
 	{
 		$this->entity_route_key = $entity_route_key;
 	}
@@ -315,7 +315,7 @@ class LaraTool
 	 * @param string|null $active_route
 	 * @return void
 	 */
-	public function setActiveRoute(string $active_route = null)
+	public function setActiveRoute(?string $active_route = null)
 	{
 		$this->active_route = $active_route;
 	}
@@ -349,7 +349,7 @@ class LaraTool
 	 * @param string|null $base_entity_route
 	 * @return void
 	 */
-	public function setBaseEntityRoute(string $base_entity_route = null)
+	public function setBaseEntityRoute(?string $base_entity_route = null)
 	{
 		$this->base_entity_route = $base_entity_route;
 	}
@@ -366,7 +366,7 @@ class LaraTool
 	 * @param string|null $parent_route
 	 * @return void
 	 */
-	public function setParentRoute(string $parent_route = null)
+	public function setParentRoute(?string $parent_route = null)
 	{
 		$this->parent_route = $parent_route;
 	}
@@ -383,7 +383,7 @@ class LaraTool
 	 * @param string|null $alias
 	 * @return void
 	 */
-	public function setAlias(string $alias = null)
+	public function setAlias(?string $alias = null)
 	{
 		$this->alias = $alias;
 	}

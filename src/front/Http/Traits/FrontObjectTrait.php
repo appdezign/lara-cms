@@ -616,7 +616,7 @@ trait FrontObjectTrait
 	 * @param string|null $str
 	 * @return string|null
 	 */
-	private function replaceShortcodes(string $str = null)
+	private function replaceShortcodes(?string $str = null)
 	{
 		if ($str) {
 

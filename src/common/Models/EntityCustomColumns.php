@@ -71,7 +71,7 @@ class EntityCustomColumns extends Model
 	 * @param string|null $value
 	 * @return void
 	 */
-	public function setFielddataAttribute(string $value = null)
+	public function setFielddataAttribute(?string $value = null)
 	{
 
 		if (empty($value)) {

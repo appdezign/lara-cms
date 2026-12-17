@@ -134,7 +134,7 @@ trait AdminTagTrait
 	 * @param string|null $taxonomy
 	 * @return object|null
 	 */
-	private function getEntityTags(string $language, object $entity, string $taxonomy = null)
+	private function getEntityTags(string $language, object $entity, ?string $taxonomy = null)
 	{
 
 		$tags = null;
@@ -183,7 +183,7 @@ trait AdminTagTrait
 	 * @param string|null $slug
 	 * @return int|null
 	 */
-	private function getTaxonomyIdbySlug(string $slug = null)
+	private function getTaxonomyIdbySlug(?string $slug = null)
 	{
 
 		if ($slug) {
